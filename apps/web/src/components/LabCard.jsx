@@ -1,0 +1,2 @@
+import React from 'react';
+export default function LabCard({lab,onOpen}){return <button className="lab-card" onClick={()=>onOpen(lab)} style={{'--accent':lab.color}}><div className="lab-card-top"><span className="area-pill">{lab.area}</span><span>↗</span></div><h3>{lab.title}</h3><p>{lab.short}</p><div className="lab-meta"><span>{lab.level}</span><span>{lab.model}</span></div><div className="question">{lab.question}</div></button>}
